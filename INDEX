@@ -1,0 +1,113 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Trinity Junior School</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+    }
+
+    header {
+      background-color: #0a3d62;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #1e3799;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 20px;
+      background-color: white;
+      margin: 15px;
+      border-radius: 8px;
+    }
+
+    h2 {
+      color: #0a3d62;
+    }
+
+    footer {
+      background-color: #0a3d62;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Trinity Junior School</h1>
+  <p>Building BrightFutures</p>
+</header>
+
+<nav>
+  <a href="#about">About Us</a>
+  <a href="#academics">Academics</a>
+  <a href="#enrolment">Enrolment</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Trinity Junior School</h2>
+  <p>
+    Trinity Junior School is committed to providing quality education
+    that nurtures academic excellence, discipline, and good morals.
+  </p>
+</section>
+
+<section id="academics">
+  <h2>Academics</h2>
+  <ul>
+    <li>ECD A & ECD B</li>
+    <li>Grade 1 – Grade 5</li>
+    <li>Qualified and caring teachers</li>
+    <li>Balanced academic and extracurricular activities</li>
+  </ul>
+</section>
+
+<section id="enrolment">
+  <h2>Enrolment</h2>
+  <p>
+    Enrolments are now open for ECD A to Grade 5.
+    Visit the school or contact us for more information.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p><strong>Phone:</strong> +263 773 041 686</p>
+  <p><strong>Email:</strong> trinityjnrschool@gmail.com</p>
+</section>
+
+<footer>
+  <p>&copy;&copy; 2025 Trinity Junior School | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+
+
